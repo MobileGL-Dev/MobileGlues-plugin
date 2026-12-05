@@ -30,20 +30,22 @@ val ContributorGroups = listOf(
     ContributorGroup(
         R.string.third_party_renderer,
         listOf(
-            Contributor("BZLZHH", R.drawable.avatar_bzlzhh), // 256
-            Contributor("Swung0x48", R.drawable.avatar_swung0x48), // 154
+            Contributor("BZLZHH", R.drawable.avatar_bzlzhh), // 391
+            Contributor("Swung0x48", R.drawable.avatar_swung0x48), // 155
             Contributor("Tungstend", R.drawable.avatar_tungstend), // 78
             Contributor("alexytomi", R.drawable.avatar_alexytomi), // 5
             Contributor("youfeng11", R.drawable.avatar_youfeng11), // 2
             Contributor("Ahmet53535353", R.drawable.avatar_ahmet53535353), // 1
+            Contributor("DHJComical", R.drawable.avatar_dhjcomical), // 1
             Contributor("crystall1nedev", R.drawable.avatar_crystall1nedev), // 1
+            Contributor("HEBEI77", R.drawable.avatar_hebei77), // 1
         ),
     ),
     // MobileGlues-plugin
     ContributorGroup(
         R.string.third_party_plugin,
         listOf(
-            Contributor("BZLZHH", R.drawable.avatar_bzlzhh), // 89
+            Contributor("BZLZHH", R.drawable.avatar_bzlzhh), // 167
             Contributor("Swung0x48", R.drawable.avatar_swung0x48), // 74
             Contributor("youfeng11", R.drawable.avatar_youfeng11), // 57
             Contributor("Tungstend", R.drawable.avatar_tungstend), // 40
@@ -55,23 +57,23 @@ val ContributorGroups = listOf(
     ContributorGroup(
         R.string.repo_release,
         listOf(
-            Contributor("Swung0x48", R.drawable.avatar_swung0x48), // 116
+            Contributor("Swung0x48", R.drawable.avatar_swung0x48), // 117
             Contributor("chy2240", R.drawable.avatar_chy2240), // 54
-            Contributor("BZLZHH", R.drawable.avatar_bzlzhh), // 34
+            Contributor("BZLZHH", R.drawable.avatar_bzlzhh), // 43
             Contributor("lgc2333", R.drawable.avatar_lgc2333), // 26
             Contributor("Evsdrg", R.drawable.avatar_evsdrg), // 23
             Contributor("usernotfound999", R.drawable.avatar_usernotfound999), // 20
+            Contributor("xiaoliyuanpp", R.drawable.avatar_xiaoliyuanpp), // 18
             Contributor("HappyDIY", R.drawable.avatar_happydiy), // 10
-            Contributor("xiaoliyuanpp", R.drawable.avatar_xiaoliyuanpp), // 10
             Contributor("qisumei", R.drawable.avatar_qisumei), // 7
             Contributor("Mo-J8X", R.drawable.avatar_mo_j8x), // 4
-            Contributor("ssbtt", R.drawable.avatar_ssbtt), // 3
-            Contributor("dontknowhy", R.drawable.avatar_dontknowhy), // 3
-            Contributor("TNTyep520", R.drawable.avatar_tntyep520), // 3
-            Contributor("Liufeng258", R.drawable.avatar_liufeng258), // 3
-            Contributor("ConfectionaryQwQ", R.drawable.avatar_confectionaryqwq), // 3
-            Contributor("DHJComical", R.drawable.avatar_dhjcomical), // 3
             Contributor("ApartTUSITU", R.drawable.avatar_aparttusitu), // 3
+            Contributor("DHJComical", R.drawable.avatar_dhjcomical), // 3
+            Contributor("ConfectionaryQwQ", R.drawable.avatar_confectionaryqwq), // 3
+            Contributor("Liufeng258", R.drawable.avatar_liufeng258), // 3
+            Contributor("TNTyep520", R.drawable.avatar_tntyep520), // 3
+            Contributor("dontknowhy", R.drawable.avatar_dontknowhy), // 3
+            Contributor("ssbtt", R.drawable.avatar_ssbtt), // 3
             Contributor("Milk13995", R.drawable.avatar_milk13995), // 2
             Contributor("Nnkshv", R.drawable.avatar_nnkshv), // 2
             Contributor("Tungstend", R.drawable.avatar_tungstend), // 2
